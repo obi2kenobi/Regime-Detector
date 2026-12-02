@@ -31,4 +31,4 @@ Indicatore Pine Script (TradingView, v6) per identificare regimi LONG/SHORT con 
 - Vedi docs/ISTRUZIONI.md per le istruzioni duso di ogni software.
 
 ## Scheda tecnica
-Vedi [docs/SCHEDA-TECNICA.md](docs/SCHEDA-TECNICA.md).
+Vedi [docs/SCHEDA-TECNICA.md](SCHEDA-TECNICA.md).
